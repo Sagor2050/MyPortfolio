@@ -146,7 +146,7 @@ export const projects: Project[] = [
     end: "Present",
     technologies: ["Next.js", "TypeScript", "PostgreSQL"],
     highlights: [
-      "Built an adaptive CS learning platform with 1,000+ questions using spaced repetition and PostgreSQL-backed progress tracking.",
+      "Built an adaptive CS learning platform using spaced repetition and PostgreSQL-backed progress tracking.",
       "Developed a modular Next.js frontend supporting sub-second page loads and real-time learning analytics."
     ]
   },
