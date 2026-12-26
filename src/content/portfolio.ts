@@ -42,7 +42,7 @@ export const education: Education[] = [
     end: "Present",
     gpa: "3.61",
     details: [
-      "Expected Graduation: May 2027",
+      "Expected Graduation: December 2027",
       "Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Computer Architecture, Operating Systems, Software Engineering, Database Systems"
     ]
   }
