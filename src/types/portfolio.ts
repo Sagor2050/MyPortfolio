@@ -38,6 +38,8 @@ export type Project = {
   end: string;
   technologies: string[];
   highlights: string[];
+  demoUrl?: string;
+  repositoryUrl?: string;
 };
 
 export type SkillGroup = {

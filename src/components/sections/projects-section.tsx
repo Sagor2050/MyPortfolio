@@ -14,8 +14,8 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
     <Section
       id="projects"
       eyebrow="Projects"
-      title="Learning products and student-centered software from the current resume."
-      intro="Current projects emphasize adaptive learning, student marketplaces, and responsive full-stack interfaces."
+      title="Team projects and student-centered software."
+      intro="Projects cover medical imaging, voice translation, adaptive learning, and a student marketplace."
     >
       <div className="grid gap-4 md:grid-cols-2">
         {projects.map((project, index) => (

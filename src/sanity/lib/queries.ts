@@ -46,6 +46,8 @@ export const portfolioQuery = defineQuery(`{
     end,
     technologies,
     highlights,
+    demoUrl,
+    repositoryUrl,
     "slug": slug.current
   },
   "skillGroups": *[_type == "skillGroup"] | order(order asc, _createdAt asc) {
